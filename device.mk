@@ -115,6 +115,9 @@ PRODUCT_PACKAGES += \
     libavservices_minijail.vendor \
     libhwbinder.vendor
 
+# Dalvik
+$(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
+
 # Display
 PRODUCT_PACKAGES += \
     gralloc.sm6150 \
