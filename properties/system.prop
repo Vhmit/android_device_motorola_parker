@@ -33,6 +33,7 @@ persist.vendor.overlay.izat.optin=rro
 
 # Graphics
 persist.demo.hdmirotationlock=false
+debug.cpurend.vsync=false
 debug.sf.enable_hwc_vds=0
 
 # Media
