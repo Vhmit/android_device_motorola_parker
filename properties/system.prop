@@ -76,7 +76,3 @@ ro.vendor.sensors.mot_ltv=tru
 
 # WiFi
 config.disable_rtt=true
-
-# WFD
-persist.debug.wfd.enable=1
-persist.sys.wfd.virtual=0
