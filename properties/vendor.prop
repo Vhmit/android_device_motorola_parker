@@ -206,7 +206,6 @@ persist.vendor.radio.flexmap_type=none
 persist.vendor.radio.enable_temp_dds=true
 
 # SoC 
-ro.soc.manufacturer=Qualcomm 
 ro.soc.model=SM6150
 
 # SurfaceFlinger
