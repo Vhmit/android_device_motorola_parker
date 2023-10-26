@@ -11,6 +11,7 @@
 /(mnt/vendor/persist|persist)/factory/audio(/.*)?                u:object_r:vendor_persist_audio_file:s0
 
 # Partition Mountpoints
+/fsg                                 u:object_r:fsg_firmware_file:s0
 /(vendor|system/vendor)/fsg          u:object_r:fsg_firmware_file:s0
 /(vendor|system/vendor)/super_fsg    u:object_r:fsg_firmware_file:s0
 /(vendor|system/vendor)/super_modem  u:object_r:firmware_file:s0
