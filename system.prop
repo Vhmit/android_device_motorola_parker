@@ -1,3 +1,7 @@
+# ART
+dalvik.vm.dex2oat-filter=quicken
+dalvik.vm.image-dex2oat-filter=quicken
+
 # Audio
 audio.offload.min.duration.secs=60
 persist.vendor.audio.hac.enable=false
