@@ -25,6 +25,9 @@ ro.charger.enable_suspend=true
 # Cutout
 ro.support_hide_display_cutout=true
 
+# FUSE
+persist.sys.fuse.passthrough.enable=true
+
 # IMS
 ro.qcom.ims.use_moto_vt_ext=true
 

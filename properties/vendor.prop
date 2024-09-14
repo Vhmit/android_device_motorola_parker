@@ -132,9 +132,6 @@ ro.vendor.hw.modem_version=.
 # FRP
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
 
-# FUSE passthrough
-persist.sys.fuse.passthrough.enable=true
-
 # Graphics
 debug.egl.hw=0 
 debug.mdpcomp.logs=0 
