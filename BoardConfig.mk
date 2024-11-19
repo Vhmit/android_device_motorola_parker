@@ -137,7 +137,7 @@ TARGET_FS_CONFIG_GEN := \
     $(DEVICE_PATH)/mot_aids.fs
 
 # FOD
-TARGET_SURFACEFLINGER_UDFPS_LIB := //$(DEVICE_PATH):libudfps_extension.moto_parker
+TARGET_SURFACEFLINGER_UDFPS_LIB := //$(DEVICE_PATH):libudfps_extension.parker
 TARGET_USES_FOD_ZPOS := true
 
 # GPS
