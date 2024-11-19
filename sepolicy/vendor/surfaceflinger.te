@@ -1,0 +1,1 @@
+dontaudit surfaceflinger vendor_file:file { read };

@@ -1,0 +1,2 @@
+allow fsck self:capability { kill };
+dontaudit fsck block_device:blk_file { read write };

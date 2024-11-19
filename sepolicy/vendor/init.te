@@ -19,3 +19,5 @@ allow init mnt_product_file:dir mounton;
 
 # Wlan firmware
 allow init firmware_file:file mounton;
+
+dontaudit init sysfs:file { write };
