@@ -182,7 +182,7 @@ vendor/lib64/libgf_hal.so
 vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor.so
 vendor/lib64/com.motorola.hardware.display.panel@1.0.so
 
-# Goodix - Firmware
+# Goodix (firmware)
 vendor/firmware/goodix-gtx5-16-04-foles.bin
 vendor/firmware/goodix-gtx5-30-04-qtpro.bin
 vendor/firmware/goodix-gtx5-38-04-foles.bin
@@ -190,6 +190,11 @@ vendor/firmware/goodix-gtx5-40-04-parker.bin
 vendor/firmware/goodix_cfg_group2.bin
 vendor/firmware/goodix_cfg_group2_parker.bin
 vendor/firmware/goodix_cfg_group2_qtpro.bin
+
+# Goodix firmware (recovery)
+vendor/firmware/goodix_cfg_group2.bin:recovery/root/vendor/firmware/goodix_cfg_group2.bin
+vendor/firmware/goodix_cfg_group2_parker.bin:recovery/root/vendor/firmware/goodix_cfg_group2_parker.bin
+vendor/firmware/goodix_cfg_group2_qtpro.bin:recovery/root/vendor/firmware/goodix_cfg_group2_qtpro.bin
 
 # Graphics - Firmware
 vendor/firmware/a225_pfp.fw
