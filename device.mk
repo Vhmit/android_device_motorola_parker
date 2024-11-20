@@ -13,7 +13,6 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay \
     $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
@@ -21,8 +20,14 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
     $(LOCAL_PATH)/overlay-lineage/lineage-sdk
 
 PRODUCT_PACKAGES += \
+    AvoidAppsInCutoutOverlay \
+    CarrierConfigRes \
+    FrameworksRes \
     NoCutoutOverlay \
-    AvoidAppsInCutoutOverlay
+    SettingsParker \
+    SystemUIParker \
+    TelephonyRes \
+    WifiOverlay
 
 # A/B
 AB_OTA_UPDATER := true
@@ -515,7 +520,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.wifi.hostapd@1.1.vendor \
     vendor.qti.hardware.wifi.supplicant@2.0.vendor \
     vendor.qti.hardware.wifi.supplicant@2.1.vendor \
-    WifiOverlay \
     wpa_supplicant \
     wpa_supplicant.conf
 
