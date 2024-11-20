@@ -5,6 +5,7 @@ ro.audio.monitorRotation=true
 use.voice.path.for.pcm.voip=false
 
 # Bluetooth
+ro.bluetooth.a2dp_offload.supported=true
 vendor.bluetooth.soc=cherokee
 
 # CNE
@@ -17,10 +18,12 @@ persist.debug.coresight.config=stm-events
 persist.vendor.overlay.izat.optin=rro
 
 # Graphics
-debug.sf.enable_hwc_vds=1
+persist.demo.hdmirotationlock=false
+debug.sf.enable_hwc_vds=0
 
 # Media
 av.offload.enable=true
+media.settings.xml=/vendor/etc/media_profiles_vendor.xml
 ro.media.recorder-max-base-layer-fps=60
 vendor.swvdec.log.level=1
 vendor.vidc.debug.level=1
@@ -46,7 +49,7 @@ persist.vendor.data.mode=concurrent
 ril.subscription.types=RUIM
 ro.telephony.default_network=27,10
 ro.vendor.use_data_netmgrd=true
-telephony.lteOnCdmaDevice=1,1
+telephony.lteOnCdmaDevice=1
 
 # Sensor
 persist.vendor.sensors.enable.mag_filter=true
