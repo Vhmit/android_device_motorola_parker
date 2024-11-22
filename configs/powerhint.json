@@ -4,7 +4,9 @@
       "Name": "CPULittleClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq",
       "Values": [
-        "9999999",
+        "1708800",
+        "1516800",
+        "1363200",
         "1209600"
       ],
       "DefaultIndex": 0,
@@ -14,10 +16,14 @@
       "Name": "CPULittleClusterMinFreq",
       "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
       "Values": [
-        "9999999",
+        "1708800",
+        "1516800",
         "1363200",
         "1209600",
-        "576000"
+        "1017600",
+        "748800",
+        "576000",
+        "300000"
       ],
       "ResetOnInit": true
     },
@@ -25,9 +31,12 @@
       "Name": "CPUBigClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq",
       "Values": [
-        "9999999",
+        "2016000",
         "1900800",
-        "1516800"
+        "1708800",
+        "1516800",
+        "1363200",
+        "1209600"
       ],
       "DefaultIndex": 0,
       "ResetOnInit": true
@@ -36,11 +45,16 @@
       "Name": "CPUBigClusterMinFreq",
       "Path": "/sys/devices/system/cpu/cpu6/cpufreq/scaling_min_freq",
       "Values": [
-        "9999999",
+        "2016000",
+        "1900800",
+        "1708800",
         "1516800",
+        "1363200",
         "1209600",
+        "1017600",
         "768000",
-        "652800"
+        "652800",
+        "300000"
       ],
       "ResetOnInit": true
     },
@@ -359,7 +373,7 @@
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 0,
-      "Value": "1363200"
+      "Value": "748800"
     },
     {
       "PowerHint": "INTERACTION",
@@ -407,19 +421,19 @@
       "PowerHint": "LAUNCH",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 3000,
-      "Value": "9999999"
+      "Value": "1209600"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 3000,
-      "Value": "9999999"
+      "Value": "652800"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 3000,
-      "Value": "9999999"
+      "Value": "576000"
     },
     {
       "PowerHint": "LAUNCH",
@@ -497,31 +511,31 @@
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "1209600"
     },
     {
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "652800"
     },
     {
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPULittleClusterMaxFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "1209600"
     },
     {
       "PowerHint": "CAMERA_LAUNCH",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "748800"
     },
     {
       "PowerHint": "CAMERA_STREAMING_MID",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 0,
-      "Value": "1900800"
+      "Value": "1516800"
     },
     {
       "PowerHint": "CAMERA_STREAMING_MID",
@@ -557,7 +571,7 @@
       "PowerHint": "CAMERA_STREAMING_HIGH",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 0,
-      "Value": "1900800"
+      "Value": "1516800"
     },
     {
       "PowerHint": "CAMERA_STREAMING_HIGH",
@@ -617,7 +631,7 @@
       "PowerHint": "CAMERA_STREAMING_LOW",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 0,
-      "Value": "1900800"
+      "Value": "1516800"
     },
     {
       "PowerHint": "CAMERA_STREAMING_LOW",
@@ -665,7 +679,7 @@
       "PowerHint": "CAMERA_STREAMING_SECURE",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 0,
-      "Value": "1900800"
+      "Value": "1516800"
     },
     {
       "PowerHint": "CAMERA_STREAMING_SECURE",
@@ -713,25 +727,25 @@
       "PowerHint": "CAMERA_SHOT",
       "Node": "CPUBigClusterMaxFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "1209600"
     },
     {
       "PowerHint": "CAMERA_SHOT",
       "Node": "CPUBigClusterMinFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "652800"
     },
     {
       "PowerHint": "CAMERA_SHOT",
       "Node": "CPULittleClusterMaxFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "1209600"
     },
     {
       "PowerHint": "CAMERA_SHOT",
       "Node": "CPULittleClusterMinFreq",
       "Duration": 1000,
-      "Value": "9999999"
+      "Value": "748800"
     },
     {
       "PowerHint": "CAMERA_SHOT",
