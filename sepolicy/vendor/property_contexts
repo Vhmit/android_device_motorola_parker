@@ -32,6 +32,11 @@ ro.vendor.boot.cid         u:object_r:vendor_mot_boot_prop:s0
 ro.vendor.fsg-id           u:object_r:vendor_mot_boot_prop:s0
 ro.vendor.zygote           u:object_r:vendor_mot_boot_prop:s0
 vendor.boot_completed      u:object_r:vendor_mot_boot_prop:s0
+ro.vendor.mot.gki.path	u:object_r:vendor_mot_boot_prop:s0
+ro.vendor.build.version.incremental	u:object_r:vendor_mot_boot_prop:s0
+ro.vendor.product.device	u:object_r:vendor_mot_boot_prop:s0
+ro.vendor.product.name	u:object_r:vendor_mot_boot_prop:s0
+ro.vendor.product.hardware.sku.variant	u:object_r:vendor_mot_boot_prop:s0
 
 # AOV
 vendor.hw.aov.             u:object_r:vendor_aov_prop:s0
