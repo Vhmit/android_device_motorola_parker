@@ -18,6 +18,9 @@ persist.vendor.cne.feature=1
 # CoreSight STM
 persist.debug.coresight.config=stm-events
 
+# Deep Sleep
+pm.sleep_mode=1
+
 # Dexopt
 pm.dexopt.first-boot=quicken
 pm.dexopt.bg-dexopt=everything
