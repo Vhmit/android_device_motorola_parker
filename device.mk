@@ -352,6 +352,7 @@ PRODUCT_PACKAGES += \
     FrameworksRes \
     NoCutoutOverlay \
     SettingsParker \
+    SettingsProviderRes \
     SystemUIParker \
     TelephonyRes \
     WifiOverlay
