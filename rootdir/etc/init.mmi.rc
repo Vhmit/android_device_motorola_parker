@@ -423,16 +423,6 @@ service vendor.charge_only_mode /vendor/bin/charge_only_mode
     capabilities SYS_BOOT
     disabled
 
-service vendor.thermal-com /vendor/bin/thermal-engine --minimode
-    class main
-    user root
-    group root system
-    socket thermal-send-client stream 0666 system oem_2907
-    socket thermal-recv-client stream 0660 system oem_2907
-    socket thermal-recv-passive-client stream 0666 system oem_2907
-    socket thermal-send-rule stream 0660 system oem_2907
-    disabled
-
 on property:vendor.wifi.tethering=false
     write /sys/module/wlan/parameters/sar_mhs disabled
 
