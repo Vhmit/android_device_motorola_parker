@@ -144,10 +144,8 @@ TARGET_MODULE_ALIASES += \
     rx_macro_dlkm.ko:audio_rx_macro.ko \
     snd_event_dlkm.ko:audio_snd_event.ko \
     snd-soc-aov-trigger.ko:aov_trigger.ko \
-    snd-soc-cs35l41.ko:cirrus_cs35l41.ko \
     snd-soc-cs47l35.ko:cirrus_cs47l35.ko \
     snd-soc-madera.ko:cirrus_madera.ko \
-    snd-soc-wm-adsp.ko:cirrus_wm_adsp.ko \
     stub_dlkm.ko:audio_stub.ko \
     swr_ctrl_dlkm.ko:audio_swr_ctrl.ko \
     swr_dlkm.ko:audio_swr.ko \
