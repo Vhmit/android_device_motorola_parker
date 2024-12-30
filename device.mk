@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Directories of dependent local repositories
+HARDWARE_PATH := hardware/motorola
+
 # Enable updating of APEXes
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
@@ -289,9 +292,10 @@ PRODUCT_PACKAGES += \
     libchrome.vendor
 
 # Moto hardware
+$(call inherit-product, $(HARDWARE_PATH)/common.mk)
+
 PRODUCT_PACKAGES += \
-    MotoActions \
-    MotoCommonOverlay
+    MotoActions
 
 # Net
 PRODUCT_PACKAGES += \
