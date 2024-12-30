@@ -537,7 +537,6 @@ vendor/bin/charge_only_mode|27635e31e62fec0b4a46d133b951861bb19821af
 
 # Perf
 vendor/bin/msm_irqbalance
-vendor/lib64/libqti-perfd-client.so
 
 # Peripheral manager
 vendor/bin/pm-proxy
@@ -921,12 +920,6 @@ vendor/lib64/libadspd.so
 vendor/lib64/libsensorslog.so
 vendor/lib64/libssc_default_listener.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate@1.0.so
-
-# Servicetracker
-vendor/bin/hw/vendor.qti.hardware.servicetracker@1.2-service
-vendor/etc/init/vendor.qti.hardware.servicetracker@1.2-service.rc
--vendor/etc/vintf/manifest/vendor.qti.hardware.servicetracker@1.2-service.xml
-vendor/lib64/hw/vendor.qti.hardware.servicetracker@1.2-impl.so
 
 # Snapdragon Computer Vision Engine - from LA.UM.9.1.r1-13700-SMxxx0.QSSI13.0
 vendor/lib64/libfastcvdsp_stub.so|af78b8104678b87fbe07d679448ae2f4bc5c461e

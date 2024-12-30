@@ -158,12 +158,6 @@ persist.vendor.media.recorder.bt709=true
 # OEM Unlock reporting
 ro.oem_unlock_supported=1
 
-# PASR
-vendor.power.pasr.enabled=true
-
-# Perf
-ro.vendor.extension_library=libqti-perfd-client.so
-
 # Qualcomm System Daemon
 persist.vendor.qcomsysd.enabled=1
 
