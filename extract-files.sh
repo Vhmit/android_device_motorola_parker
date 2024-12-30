@@ -36,6 +36,10 @@ function blob_fixup() {
     system_ext/etc/permissions/moto-telephony.xml)
         sed -i "s|system|system/system_ext|" "${2}"
         ;;
+    # Patch audio hal
+    vendor/lib/hw/audio.primary.sm6150.so)
+        "${PATCHELF}" --replace-needed "libtinycompress_vendor.so" "libtinycompress.so" "${2}"
+        ;;
     esac
 }
 
