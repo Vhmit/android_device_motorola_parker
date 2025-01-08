@@ -536,6 +536,9 @@ vendor/lib64/unnhal-acc-hvx.so
 # OEM
 vendor/bin/motobox
 
+# Offmode charging - from liber RPIS31.Q2-42-25-1
+vendor/bin/charge_only_mode|27635e31e62fec0b4a46d133b951861bb19821af
+
 # Perf
 vendor/bin/msm_irqbalance
 vendor/lib64/libqti-perfd-client.so
