@@ -28,9 +28,6 @@ pm.dexopt.bg-dexopt=everything
 # Disable Skia tracing by default
 debug.hwui.skia_atrace_enabled=false
 
-# GPS
-persist.vendor.overlay.izat.optin=rro
-
 # Graphics
 persist.demo.hdmirotationlock=false
 debug.cpurend.vsync=false
