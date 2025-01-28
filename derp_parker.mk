@@ -14,6 +14,10 @@ $(call inherit-product, device/motorola/parker/device.mk)
 # Inherit some common derpfest stuff.
 $(call inherit-product, vendor/derp/config/common_full_phone.mk)
 
+TARGET_NOT_USES_BLUR := true
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_INCLUDE_LIVE_WALLPAPERS := false
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := derp_parker
 PRODUCT_DEVICE := parker
