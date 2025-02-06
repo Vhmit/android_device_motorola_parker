@@ -1,13 +1,13 @@
 #
-# Copyright (C) 2017-2020 The LineageOS Project
+# Copyright (C) 2025 Paranoid Android
 #
 # SPDX-License-Identifier: Apache-2.0
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_parker.mk
+    $(LOCAL_DIR)/aospa_parker.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_parker-eng \
-    lineage_parker-user \
-    lineage_parker-userdebug
+    aospa_parker-eng \
+    aospa_parker-user \
+    aospa_parker-userdebug

@@ -21,9 +21,6 @@ persist.debug.coresight.config=stm-events
 # Deep Sleep
 pm.sleep_mode=1
 
-# dex2oat
-dalvik.vm.dex2oat64.enabled=true
-
 # Dexopt
 pm.dexopt.first-boot=quicken
 pm.dexopt.bg-dexopt=everything

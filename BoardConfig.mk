@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2017-2020 The LineageOS Project
+# Copyright (C) 2025 Paranoid Android
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -45,7 +45,6 @@ AUDIO_FEATURE_ENABLED_INSTANCE_ID := true
 AUDIO_FEATURE_ENABLED_PROXY_DEVICE := true
 BOARD_USES_ALSA_AUDIO := true
 BOARD_SUPPORTS_SOUND_TRIGGER := true
-USE_CUSTOM_AUDIO_POLICY := 1
 
 # Bootloader / Platform
 BOARD_USES_QCOM_HARDWARE := true
@@ -78,9 +77,7 @@ TARGET_SCREEN_DENSITY := 420
 TARGET_ENABLE_MEDIADRM_64 := true
 
 # Filesystem
-TARGET_FS_CONFIG_GEN := \
-    $(DEVICE_PATH)/configs/config.fs \
-    $(DEVICE_PATH)/configs/mot_aids.fs
+TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/mot_aids.fs
 
 # FOD
 TARGET_SURFACEFLINGER_UDFPS_LIB := //$(DEVICE_PATH):libudfps_extension.parker
@@ -95,7 +92,6 @@ USE_DEVICE_SPECIFIC_GPS := true
 
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/framework_compatibility_matrix.xml
-DEVICE_MATRIX_FILE := $(DEVICE_PATH)/configs/vintf/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
 
 # Kernel
@@ -122,10 +118,8 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_CONFIG := vendor/parker_defconfig
-TARGET_KERNEL_SOURCE := kernel/motorola/parker
-TARGET_KERNEL_ADDITIONAL_FLAGS := \
-    LLVM=1 \
-    LLVM_IAS=1
+TARGET_KERNEL_SOURCE := kernel/msm-4.14
+KERNEL_LLVM_SUPPORT := true
 
 # Kernel modules
 TARGET_MODULE_ALIASES += \
