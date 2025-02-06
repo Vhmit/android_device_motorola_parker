@@ -355,6 +355,10 @@ PRODUCT_PACKAGES += \
     TelephonyRes \
     WifiOverlay
 
+# Platform
+MSMSTEPPE := sm6150
+TARGET_BOARD_PLATFORM := $(MSMSTEPPE)
+
 # Perf
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf@2.2.vendor
