@@ -67,8 +67,6 @@ on late-fs
 
     exec_start wait_for_keymaster
     mount_all /vendor/etc/fstab.qcom --late
-    # Boot time fs tune
-    write /sys/block/dm-9/queue/read_ahead_kb 2048
 
 service sec_nvm /vendor/bin/sec_nvm
     class core
