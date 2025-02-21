@@ -18,8 +18,8 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 PRODUCT_NAME := lineage_parker
 PRODUCT_DEVICE := parker
 PRODUCT_BRAND := motorola
-PRODUCT_MODEL := motorola one zoom
-PRODUCT_MANUFACTURER := motorola
+PRODUCT_MODEL := XT2010
+PRODUCT_MANUFACTURER := Motorola
 
 PRODUCT_AAPT_CONFIG := xxxhdpi
 PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
