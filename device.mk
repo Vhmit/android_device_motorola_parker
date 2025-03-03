@@ -234,7 +234,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     init.class_main.sh \
     init.crda.sh \
-    init.mdm.sh \
     init.mmi.laser.sh \
     init.mmi.touch.sh \
     init.mmi.usb.sh \
