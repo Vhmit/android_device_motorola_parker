@@ -126,7 +126,6 @@ PRODUCT_PACKAGES += \
     libqdMetaData \
     libqdMetaData.system \
     libtinyxml \
-    libvulkan \
     memtrack.sm6150
 
 PRODUCT_PACKAGES += \
