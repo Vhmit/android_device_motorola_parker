@@ -128,9 +128,6 @@ ro.vendor.hw.modem_version=.
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
 
 # Graphics
-debug.egl.hw=0 
-debug.mdpcomp.logs=0 
-debug.sf.hw=0 
 debug.sf.predict_hwc_composition_strategy=0 
 debug.sf.auto_latch_unsignaled=0
 debug.sf.enable_gl_backpressure=false
